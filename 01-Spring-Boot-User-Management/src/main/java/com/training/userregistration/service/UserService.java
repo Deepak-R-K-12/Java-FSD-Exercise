@@ -1,17 +1,18 @@
 package com.training.userregistration.service;
 
-import com.training.userregistration.dto.RegisterRequest;
-import com.training.userregistration.dto.UpdateUserRequest;
-import com.training.userregistration.dto.UserResponse;
-import com.training.userregistration.common.exception.DuplicateEmailException;
-import com.training.userregistration.common.exception.ResourceNotFoundException;
-import com.training.userregistration.model.User;
-import org.springframework.security.crypto.password.PasswordEncoder;
-import org.springframework.stereotype.Service;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
+
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.stereotype.Service;
+
+import com.training.userregistration.dto.RegisterRequest;
+import com.training.userregistration.dto.UpdateUserRequest;
+import com.training.userregistration.dto.UserResponse;
+import com.training.userregistration.exception.DuplicateEmailException;
+import com.training.userregistration.exception.ResourceNotFoundException;
+import com.training.userregistration.model.User;
 
 @Service
 public class UserService {

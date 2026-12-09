@@ -1,10 +1,10 @@
-package com.slot.management;
+package com.training.userregistration;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ManagementApplicationTests {
+class UserregistrationApplicationTests {
 
 	@Test
 	void contextLoads() {

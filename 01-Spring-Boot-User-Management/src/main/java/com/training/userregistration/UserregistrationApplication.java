@@ -1,13 +1,13 @@
-package com.slot.management;
+package com.training.userregistration;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ManagementApplication {
+public class UserregistrationApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ManagementApplication.class, args);
+		SpringApplication.run(UserregistrationApplication.class, args);
 	}
 
 }
