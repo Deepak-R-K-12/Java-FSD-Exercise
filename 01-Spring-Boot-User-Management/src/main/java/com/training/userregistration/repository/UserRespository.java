@@ -1,14 +1,12 @@
-package com.training.userregistration.repository;
 
-import java.util.Optional;
+package com.training.userregistration.repository;
 
 import org.springframework.data.mongodb.repository.MongoRepository;
 import com.training.userregistration.model.User;
 
-public  interface  UserRespository extends MongoRepository<User,String>{
+public interface UserRespository extends MongoRepository<User, String> {
+
     boolean existsByEmailIgnoreCase(String email);
-    Optional<User> findByEmailIgnoreCase(String email);
-    
 
-
+    boolean existsByEmailIgnoreCaseAndIdNot(String email, String id);
 }

@@ -79,7 +79,9 @@ public class UserService {
               //  .anyMatch(existing -> existing.getEmail().equalsIgnoreCase(email)
                 //        && !existing.getId().equals(id));
 
-         boolean emailUsedByAnotherUser =userRespository.existsByEmailIgnoreCase(email);       
+         //boolean emailUsedByAnotherUser =userRespository.existsByEmailIgnoreCase(email);       
+        boolean emailUsedByAnotherUser =
+        userRespository.existsByEmailIgnoreCaseAndIdNot(email, id);
 
         if (emailUsedByAnotherUser) {
             throw new DuplicateEmailException("That email is already used by another user");
